@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Sparkle & Shine Cleaning Co. — Tips, Guides & Eco Living</title>
+  <meta name="description" content="Cleaning tips, home guides, and eco-friendly living advice from the Sparkle & Shine team in Pulaski, Virginia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" />
+</head>
+<body>
+
+<nav class="site-nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <svg width="38" height="38" viewBox="0 0 38 38" fill="none"><circle cx="19" cy="19" r="19" fill="#0D9488"/><path d="M19 8 L21 15 L28 15 L22.5 19.5 L25 27 L19 23 L13 27 L15.5 19.5 L10 15 L17 15 Z" fill="white" opacity="0.9"/><circle cx="19" cy="19" r="3" fill="white"/></svg>
+      <div class="nav-logo-text"><span class="nav-logo-name">Sparkle &amp; Shine</span><span class="nav-logo-tag">Cleaning Co.</span></div>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="booking.html" class="btn btn-primary nav-cta">Book Now</a>
+    <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a>
+  <a href="booking.html" class="btn btn-primary">Book Now</a>
+</div>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="section-label" style="color:rgba(255,255,255,0.6);">The Sparkle & Shine Blog</span>
+    <h1>Tips for a cleaner, happier home</h1>
+    <p>Practical advice, eco-friendly guides, and before &amp; after stories from our team in Southwest Virginia.</p>
+  </div>
+</section>
+
+<section class="section bg-white">
+  <div class="container">
+
+    <!-- SEARCH + FILTERS -->
+    <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:var(--space-6); margin-bottom:var(--space-8);">
+      <div class="blog-search" style="margin-bottom:0;">
+        <svg class="blog-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="blog-search-input" placeholder="Search articles..." aria-label="Search blog articles" />
+      </div>
+      <div class="blog-filters" role="group" aria-label="Filter by category">
+        <button class="filter-btn active" data-filter="all">All Articles</button>
+        <button class="filter-btn" data-filter="Home Tips">Home Tips</button>
+        <button class="filter-btn" data-filter="Cleaning Guides">Cleaning Guides</button>
+        <button class="filter-btn" data-filter="Eco Living">Eco Living</button>
+        <button class="filter-btn" data-filter="Before & After">Before &amp; After</button>
+      </div>
+    </div>
+
+    <!-- BLOG GRID -->
+    <div class="grid-3" id="blog-grid">
+
+      <article class="blog-card fade-in" data-category="Home Tips" data-title="10 Things Your Cleaning Service Wishes You Knew">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80&auto=format&fit=crop" alt="Professional cleaner at work" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Home Tips</span>
+          <h2 class="blog-card-title">10 Things Your Cleaning Service Wishes You Knew</h2>
+          <p class="blog-card-excerpt">Small habits that make a big difference — from picking up clutter before we arrive to understanding what "deep clean" really means. Our team shares their top insights.</p>
+          <div class="blog-card-meta"><span>June 10, 2025</span><span>·</span><span>5 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-in fade-in-delay-1" data-category="Cleaning Guides" data-title="How to Deep Clean Your Kitchen in Under 2 Hours">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80&auto=format&fit=crop" alt="Clean modern kitchen" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Cleaning Guides</span>
+          <h2 class="blog-card-title">How to Deep Clean Your Kitchen in Under 2 Hours</h2>
+          <p class="blog-card-excerpt">A step-by-step walkthrough that tackles every surface, appliance, and hidden corner without overwhelming you. Follow this guide and you'll be done before lunch.</p>
+          <div class="blog-card-meta"><span>May 28, 2025</span><span>·</span><span>7 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-in fade-in-delay-2" data-category="Eco Living" data-title="Eco-Friendly Cleaning Products That Actually Work">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1542621334-a254cf47733d?w=600&q=80&auto=format&fit=crop" alt="Eco-friendly cleaning products" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Eco Living</span>
+          <h2 class="blog-card-title">Eco-Friendly Cleaning Products That Actually Work</h2>
+          <p class="blog-card-excerpt">We tested dozens of plant-based cleaners so you don't have to. Here are our honest, no-fluff picks for every room in your house — and the ones to skip.</p>
+          <div class="blog-card-meta"><span>May 14, 2025</span><span>·</span><span>6 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-in" data-category="Before & After" data-title="Before & After: A Pulaski Home Transformation">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1560185007-5f0bb1866cab?w=600&q=80&auto=format&fit=crop" alt="Beautiful clean living room transformation" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Before &amp; After</span>
+          <h2 class="blog-card-title">Before &amp; After: A Pulaski Home Transformation</h2>
+          <p class="blog-card-excerpt">Follow along as our team tackles a 3-bedroom Pulaski home that hadn't had a deep clean in over two years. The results (with photos) will blow your mind.</p>
+          <div class="blog-card-meta"><span>April 30, 2025</span><span>·</span><span>4 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-in fade-in-delay-1" data-category="Home Tips" data-title="Why Regular Cleaning Improves Your Mental Health">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&q=80&auto=format&fit=crop" alt="Person relaxing in a clean, bright room" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Home Tips</span>
+          <h2 class="blog-card-title">Why Regular Cleaning Improves Your Mental Health</h2>
+          <p class="blog-card-excerpt">Science backs what many of us already know: a clean space calms the mind. We explore the research and share practical ways to keep your home — and headspace — clear.</p>
+          <div class="blog-card-meta"><span>April 12, 2025</span><span>·</span><span>5 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card fade-in fade-in-delay-2" data-category="Cleaning Guides" data-title="Spring Cleaning Checklist: Room by Room">
+        <img class="blog-card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80&auto=format&fit=crop" alt="Bright clean living room in spring" loading="lazy" />
+        <div class="blog-card-body">
+          <span class="blog-card-category">Cleaning Guides</span>
+          <h2 class="blog-card-title">Spring Cleaning Checklist: Room by Room</h2>
+          <p class="blog-card-excerpt">The definitive spring cleaning checklist from our professional team. Tackle every room systematically with this printable guide — nothing gets missed.</p>
+          <div class="blog-card-meta"><span>March 20, 2025</span><span>·</span><span>8 min read</span></div>
+          <a href="blog-post.html" class="btn btn-outline" style="margin-top:var(--space-4);">Read Article →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- No Results Message -->
+    <div id="no-results" style="display:none; text-align:center; padding:var(--space-16) 0;">
+      <p style="font-size:var(--text-lg); color:var(--color-text-muted);">No articles match your search. Try a different keyword or category.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- NEWSLETTER / CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Get cleaning tips in your inbox</h2>
+    <p>Join 500+ homeowners who get our monthly cleaning tips, eco guides, and exclusive subscriber-only discounts.</p>
+    <div style="display:flex; justify-content:center; margin-top:var(--space-6);">
+      <form onsubmit="event.preventDefault(); this.innerHTML='<p style=\'color:white; font-weight:600;\'>✓ You\'re subscribed! Check your inbox.</p>';" style="display:flex; gap:var(--space-3); flex-wrap:wrap; justify-content:center; max-width:480px; width:100%;">
+        <input type="email" placeholder="Your email address" required style="flex:1; min-width:200px; padding:0.75rem 1rem; border-radius:var(--radius-full); border:none; font-family:inherit; font-size:var(--text-sm);" />
+        <button type="submit" class="btn btn-white">Subscribe Free</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand-name">Sparkle &amp; Shine Cleaning Co.</div>
+      <div class="footer-brand-tagline">"A cleaner home. A clearer mind."</div>
+      <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.64 3.18 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9a16 16 0 0 0 6.91 6.91l.77-.77a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:5405550192">(540) 555-0192</a></div>
+      <div class="footer-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:hello@sparkleandshineva.com">hello@sparkleandshineva.com</a></div>
+    </div>
+    <div>
+      <div class="footer-heading">Services</div>
+      <ul class="footer-links" role="list">
+        <li><a href="services.html#residential">Residential</a></li>
+        <li><a href="services.html#commercial">Commercial</a></li>
+        <li><a href="services.html#deepclean">Deep Clean</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Company</div>
+      <ul class="footer-links" role="list">
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Hours</div>
+      <ul class="footer-links" role="list">
+        <li><span style="color:rgba(255,255,255,0.45)">Mon–Fri</span> <span>8am – 6pm</span></li>
+        <li><span style="color:rgba(255,255,255,0.45)">Saturday</span> <span>9am – 4pm</span></li>
+        <li><span style="color:rgba(255,255,255,0.45)">Sunday</span> <span>Closed</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Sparkle &amp; Shine Cleaning Co. All rights reserved.</span>
+    <div style="display:flex; gap:var(--space-5);"><a href="#">Privacy Policy</a><a href="admin.html">Admin</a></div>
+  </div>
+</footer>
+
+<div class="floating-book" aria-hidden="true">
+  <a href="booking.html" class="btn btn-primary">Book Now</a>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+// Blog filter & search
+const cards = document.querySelectorAll('#blog-grid .blog-card');
+const filterBtns = document.querySelectorAll('.filter-btn');
+const searchInput = document.getElementById('blog-search-input');
+
+function filterCards() {
+  const activeFilter = document.querySelector('.filter-btn.active').dataset.filter;
+  const query = searchInput.value.toLowerCase();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const cat = card.dataset.category;
+    const title = card.dataset.title.toLowerCase();
+    const matchesFilter = activeFilter === 'all' || cat === activeFilter;
+    const matchesSearch = !query || title.includes(query);
+    const show = matchesFilter && matchesSearch;
+    card.style.display = show ? '' : 'none';
+    if (show) visible++;
+  });
+
+  document.getElementById('no-results').style.display = visible === 0 ? 'block' : 'none';
+}
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    filterCards();
+  });
+});
+
+searchInput.addEventListener('input', filterCards);
+</script>
+</body>
+</html>
